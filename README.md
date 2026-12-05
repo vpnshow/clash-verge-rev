@@ -6,14 +6,17 @@
 
 Clash Verge Rev 是基于 Tauri 与 Mihomo 内核的桌面代理客户端。本文按实际操作顺序说明客户端获取、机场订阅导入、节点选择、系统代理、规则模式和 TUN 模式，并提供无法上网时的排查步骤。
 
-| 核对项 | 说明 |
-| --- | --- |
-| 平台 | Windows、macOS、Linux；本文截图以桌面界面为例 |
-| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
-| 导入格式 | Clash/Mihomo YAML 配置或对应订阅链接 |
-| 权限 | 系统代理与 TUN 权限不同；TUN 需按平台完成服务/权限配置 |
+<a name="clash-verge-rev-get-subscription-url"></a>
 
-官方操作入口：[Clash Verge Rev 快速入门](https://www.clashverge.dev/guide/quickstart.html)。
+## 获取订阅地址
+
+登录机场用户中心，复制 **Clash/Mihomo 格式的订阅地址**。已有地址可直接[导入配置文件](#clash-verge-rev-import-subscription-profile)。
+
+复制地址前可关闭浏览器自动翻译，避免链接被改写。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
 
 <a name="clash-verge-rev-download"></a>
 
@@ -23,20 +26,18 @@ Clash Verge Rev 是基于 Tauri 与 Mihomo 内核的桌面代理客户端。本�
 
 基于 Mihomo 内核的桌面代理客户端，功能完整，界面简洁，支持订阅管理、节点切换与自定义主题
 
+| 核对项 | 说明 |
+| --- | --- |
+| 平台 | Windows、macOS、Linux；本文截图以桌面界面为例 |
+| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
+| 导入格式 | Clash/Mihomo YAML 配置或对应订阅链接 |
+| 权限 | 系统代理与 TUN 权限不同；TUN 需按平台完成服务/权限配置 |
+
+官方操作入口：[Clash Verge Rev 快速入门](https://www.clashverge.dev/guide/quickstart.html)。
+
 <a name="clash-verge-rev-subscription-and-node-setup"></a>
 
 ## Clash Verge Rev 机场订阅导入与节点切换
-
-<a name="clash-verge-rev-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场官网后台，复制 **订阅链接**。\
-⚠️ 建议**关闭浏览器自动翻译功能**，避免订阅链接被错误处理。
 
 <a name="clash-verge-rev-import-subscription-profile"></a>
 
