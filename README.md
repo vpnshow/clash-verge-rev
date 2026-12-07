@@ -12,8 +12,6 @@ Clash Verge Rev 是基于 Tauri 与 Mihomo 内核的桌面代理客户端。本�
 
 登录机场用户中心，复制 **Clash/Mihomo 格式的订阅地址**。已有地址可直接[导入配置文件](#clash-verge-rev-import-subscription-profile)。
 
-复制地址前可关闭浏览器自动翻译，避免链接被改写。
-
 ✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 
 按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
@@ -29,7 +27,6 @@ Clash Verge Rev 是基于 Tauri 与 Mihomo 内核的桌面代理客户端。本�
 | 核对项 | 说明 |
 | --- | --- |
 | 平台 | Windows、macOS、Linux；本文截图以桌面界面为例 |
-| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
 | 导入格式 | Clash/Mihomo YAML 配置或对应订阅链接 |
 | 权限 | 系统代理与 TUN 权限不同；TUN 需按平台完成服务/权限配置 |
 
@@ -61,8 +58,6 @@ Clash Verge Rev 是基于 Tauri 与 Mihomo 内核的桌面代理客户端。本�
 - 点击无线图标可测试延迟
 - **直接单击节点名称即可切换**
 
-> 其他选项如不清楚用途，建议保持默认，不要随意修改。
-
 <img alt="Clash Verge Rev 选择节点" src="https://i.eoht.net/docs/20260105115525822.webp" width="688">
 
 <a name="clash-verge-rev-enable-system-proxy"></a>
@@ -76,7 +71,7 @@ Clash Verge Rev 是基于 Tauri 与 Mihomo 内核的桌面代理客户端。本�
 
 <img alt="Clash Verge Rev 开启系统代理" src="https://i.eoht.net/docs/20260105115059757.webp" width="688">
 
-系统代理只影响遵循该设置的应用。打开目标网站后，在连接记录中确认域名、命中规则与出口节点；有延迟数值不等于目标服务一定可用。
+系统代理只影响遵循该设置的应用。打开目标网站，再到连接记录中确认域名、命中规则与出口节点。
 
 <a name="clash-verge-rev-first-use-tips"></a>
 
@@ -120,7 +115,7 @@ Clash Verge Rev 是基于 Tauri 与 Mihomo 内核的桌面代理客户端。本�
 
 ## Clash Verge Rev TUN 模式设置
 
-TUN 通过虚拟网卡与路由接管 IP 流量，Windows、macOS、Linux 的实现和权限要求不同。它适用于不遵循系统代理的应用，但不能保证所有模拟器或所有流量都被接管。
+TUN 通过虚拟网卡与路由接管 IP 流量，适用于不遵循系统代理的应用。Windows、macOS、Linux 的实现和权限要求不同。
 
 1. 先用系统代理验证订阅和节点可用，停止其他 VPN/TUN 软件。
 2. 在主界面或设置中找到 **TUN 模式**。若提示服务未安装或未运行，先按客户端引导安装/启动服务并授予系统所需权限。
